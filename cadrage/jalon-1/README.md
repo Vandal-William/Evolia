@@ -24,6 +24,7 @@ Matrice de positionnement, tableau comparatif de six alternatives (statu quo, in
 
 ## Déclaration d'usage de l'IA
 
+
 Claude (Anthropic) a été utilisé pour synthétiser et anonymiser les retours terrain collectés, challenger nos hypothèses juridiques initiales (secret médical, RGPD) par des recherches factuelles, et analyser l'existant institutionnel (LPI) afin d'affiner le positionnement de notre idée.
 
 ## Contribution et regard critique
