@@ -1,6 +1,6 @@
 # Contribution et regard critique — William Vandal
 ## Jalon : Preuves terrain
-- **Produit** : 8 entretiens LinkedIn + 1 réponse longue, sur 50+ sollicités → [Fiche élève](https://claude.ai/artifact/7FhgVYWEZ1wnyEKVEyR5UX) · [Carnet de suivi](https://claude.ai/artifact/GcUAui7Cx5FNiPKRgsWBXM).
+- **Produit** : 8 entretiens LinkedIn + 1 réponse longue, sur 50+ sollicités.
 - **Limite remise en question** : échantillon 100 % LinkedIn, réponse ~12 %, biais vers enseignants déjà sensibilisés à l'inclusion.
 - **Retenu** : l'hypothèse « diagnostic avant tout » est contredite (4/6) — l'information fonctionnelle prime sur l'étiquette médicale.
 ## Jalon : Carte des parties prenantes
