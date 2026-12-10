@@ -8,7 +8,7 @@ Ce dossier rassemble les quatre artefacts du jalon 1 : énoncé du problème, pr
 
 ### 1. Énoncé en deux phrases
 Un problème, une solution, formulés pour être compris en dix secondes.
-→ [artefacts.md](artefacts.md)
+→ [enonces.md](enonces.md)
 
 ### 2. Preuves terrain
 Neuf retours exploitables, obtenus auprès d'enseignants du premier degré et d'une professeure documentaliste, qui contredisent notre hypothèse initiale et font émerger les vraies attentes.
